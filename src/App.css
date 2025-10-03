@@ -1,0 +1,123 @@
+/* General page styling */
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator-container {
+  text-align: center;
+  color: #333;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #222;
+}
+
+/* Calculator box */
+.calculator {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  display: inline-block;
+}
+
+.display {
+  background: #222;
+  color: #0f0;
+  font-size: 28px;
+  text-align: right;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  min-width: 240px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  padding: 18px;
+  font-size: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Number buttons (0–9) - brighter yellow */
+button:not(.surname-btn):not(:nth-child(4n)) {
+  background: #ffeb3b;   /* bright yellow */
+  color: #000;           /* black text */
+}
+
+button:not(.surname-btn):not(:nth-child(4n)):hover {
+  background: #fdd835;   /* darker yellow */
+}
+
+/* Operator buttons */
+button:nth-child(4n) {
+  background: #ff9800;
+  color: white;
+}
+
+button:nth-child(4n):hover {
+  background: #e68900;
+}
+
+/* C button */
+button:nth-child(14) {
+  background: #f44336;
+  color: white;
+}
+button:nth-child(14):hover {
+  background: #d32f2f;
+}
+
+/* = button */
+button:nth-child(15) {
+  background: #4caf50;
+  color: white;
+}
+button:nth-child(15):hover {
+  background: #3e8e41;
+}
+
+/* Surname button */
+.surname-btn {
+  width: 100%;
+  background: #2196f3;
+  color: white;
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 20px;
+}
+.surname-btn:hover {
+  background: #1976d2;
+}
